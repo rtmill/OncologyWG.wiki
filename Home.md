@@ -1,7 +1,7 @@
 ## Introduction 
 
 // WG introductory statement with purpose, goals 
-*   [Meeting Schedule]()
+*   [Subgroups & Meeting Schedule]()
 *   [Roadmap]()
 
 ## CDM Extension 
@@ -18,6 +18,7 @@
   [General ETL Guidelines]() ( to help others write their own ETL ) 
 #### What's available:
 *  [NAACCR ETL]()
+    * [Walkthrough]()
     * [From NAACCR]()
     * [From METRIQ]()
     * [SQL ETL]()
