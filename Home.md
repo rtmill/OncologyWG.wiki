@@ -1,4 +1,4 @@
-## Introduction 
+## Oncology WG
 
 // WG introductory statement with purpose, goals 
 *   [Subgroups & Meeting Schedule]()
