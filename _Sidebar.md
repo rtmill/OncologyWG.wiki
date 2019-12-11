@@ -2,9 +2,11 @@
 -  [Subgroups & Meeting Schedule]()
 -  [Roadmap]()
 ### [CDM Extension]()
--  [Episode]()
--  [Episode_Event]()
--  ...
+-  [Data Model]()
+   -  [Episode]()
+   -  [Episode_Event]()
+   -  ...
+-  [Vocabularies]()
 
 ### [ETL]()
 - [Developer Guidelines]()
@@ -12,3 +14,12 @@
   - [Walkthrough]()
   - [Fixed-width conversion]()
   - [SQL ETL]()
+
+### [Analysis]()
+-  [Survival]()
+-  ...
+
+### [Testing]()
+-  [Unit Testing]()
+-  [Data Quality Dashboard]()
+-  ...
