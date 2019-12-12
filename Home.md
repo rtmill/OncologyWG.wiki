@@ -12,8 +12,10 @@ subgroup|description|meeting schedule|meeting link|contact
 
 // Description of what we've accomplished and plan to accomplish, specify what we are currently working on
 
-## CDM Extension 
-// Background, rationale, approach
+
+## Contents
+
+#### [CDM Extension ](CDM-Extension)
 *  [Data Model]()
     * [Episode]()
     * [Episode_Event]()
