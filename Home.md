@@ -51,4 +51,4 @@ subgroup|meeting schedule|link|contact
 
 
 ***
-// The general approach is to have a home page that contains general workgroup information with links to other sections. The high level content categories (cdm extension, ETL, analysis, testing) each have their own page. 
+// The general approach is to have a home page that contains general workgroup information with links to other sections. The high level content categories (cdm extension, ETL, analysis, testing) each have their own page and subpages. 
