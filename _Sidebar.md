@@ -1,6 +1,6 @@
 ### [Oncology WG](Home)
--  [Subgroups & Meeting Schedule](#subgroups--meeting-schedule)
--  [Roadmap](#Roadmap)
+-  [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
+-  [Roadmap](Home#Roadmap)
 ### [CDM Extension](CDM-Extension)
 -  [Data Model]()
    -  [Episode]()
