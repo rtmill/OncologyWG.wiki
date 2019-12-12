@@ -1,3 +1,7 @@
+
+// RM: The general approach is to have a home wiki that contains general workgroup information with links to other sections. The high level content categories (cdm extension, ETL, analysis, testing) would each have their own page and subpages. Each subgroup could have its own page to store notes, documents, etc. 
+***
+
 ## Oncology WG
 
 // TODO: WG introductory statement with purpose, goals 
@@ -50,5 +54,3 @@ subgroup|meeting schedule|link|contact
 
 
 
-***
-// The general approach is to have a home page that contains general workgroup information with links to other sections. The high level content categories (cdm extension, ETL, analysis, testing) each have their own page and subpages. Each subgroup could have its own page for notes, documents, etc. 
