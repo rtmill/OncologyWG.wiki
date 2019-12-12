@@ -32,14 +32,11 @@ subgroup|description|meeting schedule|meeting link|contact
         * [NAACCR_data_points]()
 * ... 
 
-## Anaylsis
-// Introduction
- #### What's available:
+#### [Anaylsis]()
+*  [Survival]()
 *  [...]()
 
-## Testing
-// Introduction
- #### What's available
+#### [Testing]()
 *  [Unit Testing]() 
 *  [Data Quality Dashboard]()
 *  ...
