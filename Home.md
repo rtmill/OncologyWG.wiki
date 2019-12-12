@@ -22,11 +22,8 @@ subgroup|description|meeting schedule|meeting link|contact
     * ...
 *  [Vocabularies]()
 
-## ETL 
-// Introduction
-
-  [General ETL Guidelines]() ( to help others write their own ETL ) 
-#### What's available:
+#### [ETL](ETL)
+*  [General ETL Guidelines]() ( to help others write their own ETL ) 
 *  [NAACCR ETL]()
     * [Walkthrough]()
     * [From NAACCR]()
