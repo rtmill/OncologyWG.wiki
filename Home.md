@@ -26,8 +26,7 @@ subgroup|description|meeting schedule|meeting link|contact
 *  [General ETL Guidelines]() ( to help others write their own ETL ) 
 *  [NAACCR ETL]()
     * [Walkthrough]()
-    * [From NAACCR]()
-    * [From METRIQ]()
+    * [Fixed-width conversion]()
     * [SQL ETL]()
         * [NAACCR_data_points]()
 * ... 
