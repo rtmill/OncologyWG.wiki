@@ -1,18 +1,26 @@
 ## Oncology WG
 
-// WG introductory statement with purpose, goals 
+// TODO: WG introductory statement with purpose, goals 
+
+(Placeholder) 
+MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support observational cancer research.
 
 ###   Subgroups & Meeting Schedule
-subgroup|description|meeting schedule|meeting link|contact
-:------------------|:--------------------------|:------------|:--------------------|:--------------
-|Development|TODO|Wednesdays 10:00AM EST|(link goes here)|m-gurley@northwestern.edu
-|...|......|(link goes here)|...
+// intro?
+
+
+subgroup|meeting schedule|link|contact
+:------------------|:--------------------------|:------------|:--------------------
+|Development|Wednesdays 10:00AM EST|[meeting info](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule)|m-gurley@northwestern.edu
+|CDM/Vocabulary|Thursdays 10:00AM EST|[meeting info](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule)|rimma-belenkaya@gmail.com
+|...|...|(link goes here)|...
 
 ###   Roadmap
 
-// Description of what we've accomplished and plan to accomplish, specify what we are currently working on. (Another table here?)
 
+// TODO: Description of what we've accomplished and plan to accomplish, specify what we are currently working on. (Another table here?)
 
+***
 ## Contents
 
 #### [CDM Extension ](CDM-Extension)
@@ -23,7 +31,7 @@ subgroup|description|meeting schedule|meeting link|contact
 *  [Vocabularies]()
 
 #### [ETL](ETL)
-*  [General ETL Guidelines]() ( to help others write their own ETL ) 
+*  [General ETL Guidelines]()
 *  [NAACCR ETL]()
     * [Walkthrough]()
     * [Fixed-width conversion]()
