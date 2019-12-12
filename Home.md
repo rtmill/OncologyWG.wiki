@@ -10,7 +10,7 @@ subgroup|description|meeting schedule|meeting link|contact
 
 ###   Roadmap
 
-// Description of what we've accomplished and plan to accomplish, specify what we are currently working on
+// Description of what we've accomplished and plan to accomplish, specify what we are currently working on. (Another table here?)
 
 
 ## Contents
