@@ -1,8 +1,16 @@
 ## Oncology WG
 
 // WG introductory statement with purpose, goals 
-*   [Subgroups & Meeting Schedule]()
-*   [Roadmap]()
+
+###   Subgroups & Meeting Schedule
+subgroup|description|meeting schedule|meeting link|contact
+:------------------|:--------------------------|:------------|:--------------------|:--------------
+|Development|TODO|Wednesdays 10:00AM EST|(link goes here)|m-gurley@northwestern.edu
+|...|......|(link goes here)|...
+
+###   Roadmap
+
+// Description of what we've accomplished and plan to accomplish, specify what we are currently working on
 
 ## CDM Extension 
 // Background, rationale, approach
