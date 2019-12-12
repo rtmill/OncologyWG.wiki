@@ -1,4 +1,3 @@
-## ETL 
 // Introduction
 
   [Developer Guidelines]() ( to help others write their own ETL ) 
