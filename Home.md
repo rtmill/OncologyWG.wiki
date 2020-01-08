@@ -1,6 +1,4 @@
 
-// RM: The general approach is to have a home wiki that contains general workgroup information with links to other sections. The high level content categories (cdm extension, ETL, analysis, testing) would each have their own page and subpages. Each subgroup could have its own page to store notes, documents, etc. 
-***
 
 ## Oncology WG
 
@@ -13,10 +11,10 @@ MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support obser
 // intro?
 
 
-subgroup|meeting schedule|link|contact
+subgroup|schedule|links|contact
 :------------------|:--------------------------|:------------|:--------------------
-|Development|Wednesdays 10:00AM EST|[meeting info](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule)|m-gurley@northwestern.edu
-|CDM/Vocabulary|Thursdays 10:00AM EST|[meeting info](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule)|rimma-belenkaya@gmail.com
+|Development|Wed 10:00AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule) -- [Notes](todo)|m-gurley@northwestern.edu
+|CDM/Vocabulary|Thu 10:00AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule) -- [Notes](todo)|rimma-belenkaya@gmail.com
 |...|...|(link goes here)|...
 
 ###   Roadmap
