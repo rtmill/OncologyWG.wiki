@@ -11,11 +11,12 @@ MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support obser
 // intro?
 
 
-subgroup|schedule|links|contact
+subgroup|schedule|links|main contact
 :------------------|:--------------------------|:------------|:--------------------
-|Development|Wed 10:00AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule) -- [Notes](todo)|m-gurley@northwestern.edu
-|CDM/Vocabulary|Thu 10:00AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule) -- [Notes](todo)|rimma-belenkaya@gmail.com
-|...|...|(link goes here)|...
+|Development|Wed 10AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule) -- [Notes](todo)|m-gurley@northwestern.edu
+|CDM/Vocabulary|Thu 10AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule) -- [Notes](todo)|rimma-belenkaya@gmail.com
+|Outreach/Research|Tue 10PM EST (1st & 3rd)|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:outreach_schedule) -- [Notes](todo)|...
+|Genomic|Fri 9AM EST|[Meeting](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:genomic_schedule) -- [Notes](todo)|...
 
 ###   Roadmap
 
